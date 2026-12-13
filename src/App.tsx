@@ -33,6 +33,8 @@ export const App = () => {
       <HomeStack.Navigator
         initialRouteName="HomeScreen"
         screenOptions={{
+          // From iOS 26, swiping right anywhere goes back by default, which hijacks the drag on SlideButton.
+          fullScreenGestureEnabled: false,
           headerBackTitle: "Tilbage",
           headerStyle: {
             backgroundColor: "#46a096",

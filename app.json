@@ -25,17 +25,29 @@
     },
     "name": "Skoleglæde.nu Bank",
     "orientation": "portrait",
-    "plugins": ["expo-font", "expo-secure-store"],
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "android": {
+            "imageWidth": 288
+          },
+          "backgroundColor": "#ffffff",
+          "image": "./assets/splash-screen.png",
+          "ios": {
+            "imageWidth": 390
+          },
+          "resizeMode": "contain"
+        }
+      ]
+    ],
     "primaryColor": "#ffffff",
     "runtimeVersion": {
       "policy": "sdkVersion"
     },
     "slug": "skoleglaede-nu-bank",
-    "splash": {
-      "backgroundColor": "#ffffff",
-      "image": "./assets/splash-screen.png",
-      "resizeMode": "contain"
-    },
     "updates": {
       "url": "https://u.expo.dev/05295410-15d6-11e9-8b84-313f96953860"
     },

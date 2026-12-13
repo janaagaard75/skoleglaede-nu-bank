@@ -52,7 +52,7 @@ export const SlideButton = (props: Props) => {
 
         Animated.timing(animatedPosition, {
           duration: 100,
-          easing: Easing.ease,
+          easing: (value) => Easing.ease(value),
           toValue: 0,
           useNativeDriver: true,
         }).start(() => {

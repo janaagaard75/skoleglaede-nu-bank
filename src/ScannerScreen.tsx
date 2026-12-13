@@ -7,8 +7,8 @@ import {
 } from "expo-camera";
 import { Component } from "react";
 import { Dimensions, Text, View } from "react-native";
-import { ifIphoneX } from "react-native-iphone-x-helper";
 import { HomeStackParamList } from "./App";
+import { BottomButtonArea } from "./BottomButtonArea";
 import { SlideButton } from "./SlideButton";
 import { Action } from "./actions/Action";
 import { parseCodeValue } from "./parseCodeValue";
@@ -106,20 +106,14 @@ export class ScannerScreen extends Component<Props, State> {
         <Text
           style={{
             fontSize: 20,
-            marginBottom: 10,
+            marginBottom: 20,
             marginTop: 10,
             textAlign: "center",
           }}
         >
           {this.getText(this.state.currentAction)}
         </Text>
-        <View
-          style={{
-            marginBottom: ifIphoneX(50, 30),
-            marginTop: 10,
-            paddingHorizontal: 20,
-          }}
-        >
+        <BottomButtonArea>
           <SlideButton
             disabled={this.state.currentAction === undefined}
             onSlide={() => {
@@ -127,7 +121,7 @@ export class ScannerScreen extends Component<Props, State> {
             }}
             title="Bekræft"
           />
-        </View>
+        </BottomButtonArea>
       </View>
     );
   }

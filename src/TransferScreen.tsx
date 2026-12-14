@@ -1,8 +1,8 @@
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useRef, useState } from "react";
 import { Text, View } from "react-native";
-import { ifIphoneX } from "react-native-iphone-x-helper";
 import { HomeStackParamList } from "./App";
+import { BottomButtonArea } from "./BottomButtonArea";
 import { Button } from "./Button";
 import { formatAsCurrency } from "./formatAsCurrency";
 import { SlideButton } from "./SlideButton";
@@ -83,19 +83,13 @@ export const TransferScreen = (props: Props) => {
           />
         ))}
       </View>
-      <View
-        style={{
-          marginBottom: ifIphoneX(50, 30),
-          paddingHorizontal: 20,
-          width: "100%",
-        }}
-      >
+      <BottomButtonArea>
         <SlideButton
           disabled={selectedTransfer === TransferAmount.None}
           onSlide={transfer}
           title="Overfør"
         />
-      </View>
+      </BottomButtonArea>
     </View>
   );
 };

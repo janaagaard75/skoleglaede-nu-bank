@@ -1,8 +1,8 @@
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { Dimensions, View } from "react-native";
-import { ifIphoneX } from "react-native-iphone-x-helper";
 import { Account } from "./Account";
 import { HomeStackParamList } from "./App";
+import { BottomButtonArea } from "./BottomButtonArea";
 import { Button } from "./Button";
 
 type Props = NativeStackScreenProps<HomeStackParamList, "HomeScreen"> & {
@@ -90,12 +90,7 @@ export const HomeScreen = (props: Props) => {
           title="Overfør til opsparing"
         />
       </View>
-      <View
-        style={{
-          marginBottom: ifIphoneX(50, 30),
-          paddingHorizontal: 20,
-        }}
-      >
+      <BottomButtonArea>
         <Button
           fontSize={16}
           onPress={() => {
@@ -103,7 +98,7 @@ export const HomeScreen = (props: Props) => {
           }}
           title="Scan QR-kode"
         />
-      </View>
+      </BottomButtonArea>
     </View>
   );
 };

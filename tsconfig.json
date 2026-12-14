@@ -8,12 +8,8 @@
     "noFallthroughCasesInSwitch": true,
     "noImplicitReturns": true,
     "noUncheckedIndexedAccess": true,
-    "strict": true
+    "strict": true,
+    "types": ["node"]
   },
-  "exclude": [
-    "./dist/",
-    "./babel.config.js",
-    "./metro.config.js",
-    "./jest.config.js"
-  ]
+  "exclude": ["./dist/", "./metro.config.js", "./jest.config.js"]
 }

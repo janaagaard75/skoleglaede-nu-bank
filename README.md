@@ -14,10 +14,8 @@ Start the local server. This will give you a QR code that you can scan using the
 
 Known package:
 
-@babel/core
 @expo/vector-icons
 @types/react-native
-babel-preset-expo
 expo
 expo-barcode-scanner
 expo-secure-store
@@ -39,7 +37,6 @@ eslint-config-prettier
 eslint-plugin-prettier
 eslint-plugin-react
 prettier
-react-native-iphone-x-helper
 tslib
 
 ## Wish list

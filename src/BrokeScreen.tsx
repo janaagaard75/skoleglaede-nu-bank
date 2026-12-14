@@ -1,7 +1,7 @@
 import { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { Text, View } from "react-native";
-import { ifIphoneX } from "react-native-iphone-x-helper";
 import { HomeStackParamList } from "./App";
+import { BottomButtonArea } from "./BottomButtonArea";
 import { SlideButton } from "./SlideButton";
 
 type Props = NativeStackScreenProps<HomeStackParamList, "BrokeScreen"> & {
@@ -43,18 +43,12 @@ export const BrokeScreen = (props: Props) => {
           Denne handling kan ikke fortrydes.
         </Text>
       </View>
-      <View
-        style={{
-          marginBottom: ifIphoneX(50, 30),
-          paddingHorizontal: 20,
-          width: "100%",
-        }}
-      >
+      <BottomButtonArea>
         <SlideButton
           onSlide={broke}
           title="Fallit"
         />
-      </View>
+      </BottomButtonArea>
     </View>
   );
 };
